@@ -160,5 +160,5 @@ function vMe(){$("#v-me").innerHTML=`<div class="top"><div class="hi" style="fon
 /* ---------- shell ---------- */
 let tab="home";
 function render(){vHome();vRewards();vFinance();vCards();vMe();$$(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+tab));$$("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===tab))}
-$("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;tab=b.dataset.t;render();$("#app").scrollTo?.(0,0);scrollTo(0,0)};
+$("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;tab=b.dataset.t;render();$("#app").scrollTo(0,0)};
 render();
